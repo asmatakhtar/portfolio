@@ -86,7 +86,7 @@
   const el = document.getElementById('typewriter');
   if (!el) return;
 
-  const phrases = ['Python Developer', 'AI Enthusiast', 'Problem Solver', 'Automation Expert'];
+  const phrases = ["AI Engineer" ,"Python Developer" ,"Deep Learning Enthusiast"];
   let phraseIdx = 0;
   let charIdx = 0;
   let isDeleting = false;
