@@ -856,8 +856,8 @@ img, svg { display: block; }
 /* Project image */
 .project-img-wrap {
   position: relative;
-  width: calc(100% + 64px);
-  margin: -32px -32px 24px -32px;
+  width: 100%;
+   margin: 0 0 24px 0;
   border-radius: 16px 16px 0 0;
   overflow: hidden;
   height: 180px;
